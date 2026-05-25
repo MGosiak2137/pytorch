@@ -1,0 +1,8 @@
+dataset,model,augment,epochs,batch_size,train_subset,test_subset,accuracy,final_loss
+CIFAR10,densenet,False,2,16,1000,500,32.4,1.7923
+CIFAR10,densenet_pretrained,False,2,16,1000,500,70.6,0.6928
+CIFAR10,simple_cnn,False,2,16,1000,500,35.0,1.6796
+CIFAR10,simple_cnn,True,2,16,1000,500,32.2,1.9297
+CIFAR10,vit_small,False,2,16,1000,500,58.8,0.9658
+SVHN,simple_cnn,True,2,16,1000,500,19.2,2.2593
+CIFAR100,simple_cnn,True,2,16,1000,500,1.6,4.5719
